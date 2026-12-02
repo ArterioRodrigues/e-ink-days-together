@@ -3,7 +3,7 @@
 
 struct OnBoardDataImage {
   String id;
-  String file;
+  String path;
   int width;
   int height;
   String format;

@@ -8,7 +8,7 @@ unsigned long lastPoll = 0;
 
 void setup() {
     Serial.begin(SERIAL_BAUD);
-    connectLittleFS();
+    LittleFS.begin(true);
     connectNetwork();
     connectDisplay();
 
