@@ -7,9 +7,9 @@ String fetch(String url) {
 
   HTTPClient http;
   http.begin(client, String(url));
-
-  if (http.GET() != 200) {
-    Serial.printf("HTTP code: %d\n", http.GET());
+  int code = http.GET();
+  if (code != 200) {
+    Serial.printf("HTTP code: %d\n", code);
     http.end();
     return "";
   }
@@ -17,18 +17,6 @@ String fetch(String url) {
   String payload = http.getString();
   http.end();
   return payload;
-}
-
-void checkForUpdate() {
-  String payload = fetch(FW_INFO_URL);
-
-  JsonDocument doc;
-  deserializeJson(doc, payload);
-
-  if ((int)doc["version"] > FW_VERSION) {
-    httpUpdate.setFollowRedirects(HTTPC_STRICK_FOLLOW_REDIRECTS);
-    httpUpdate.update(client, doc["url"].as<const char *>());
-  }
 }
 
 bool applyJson(const String &body) {
@@ -39,7 +27,7 @@ bool applyJson(const String &body) {
     return false;
   }
 
-  if (!doc["version"].is<int>() || !doc["items"].is<JsonArray>()) {
+  if (!doc["version"].is<int>()) {
     Serial.println("JSON, structure not as expected ");
     return false;
   }
@@ -53,26 +41,35 @@ bool applyJson(const String &body) {
   return true;
 }
 
+void checkForUpdate() {
+  String payload = fetch(FW_INFO_URL);
+  
+  JsonDocument doc;
+  deserializeJson(doc, payload);
+
+  if ((int)doc["version"] > FW_VERSION) {
+	WiFiClientSecure client;
+    client.setInsecure();
+	
+    httpUpdate.setFollowRedirects(HTTPC_STRICT_FOLLOW_REDIRECTS);
+    httpUpdate.update(client, doc["url"].as<const char *>());
+  }
+}
+
 void checkForData() {
   String payload = fetch(String(DATA_URL) + "?t=" + String(millis()));
   if (!applyJson(payload)) {
-    http.end();
     return;
   }
 
   File file = LittleFS.open("/data/data.json", "w");
   file.print(payload);
   file.close();
-
-  http.end();
 }
 
 void fetchImage(String path) {
   String payload = fetch(String(IMAGES_URL) + String(path));
-  JsonDocument doc;
-  deserializeJson(doc, payload);
-
-  print(doc);
+  Serial.println(payload);
 }
 
 void connectNetwork() {

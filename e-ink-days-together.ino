@@ -1,4 +1,4 @@
-#include "config.h"
+#include "src/config.h"
 #include "src/pch.h"
 #include "src/littleFS.h"
 #include "src/net.h"

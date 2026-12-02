@@ -20,19 +20,19 @@
   "firstDate": "Sat Dec  13 12:03:33 EST 2025",
 
   "images": [
-    [
+	{
       "id": "image-1",
       "file": "images/image-1.rle",
       "width": 100,
       "height": 100,
       "format": "rle"
-    ],
-    [
+	},
+    {
       "id": "image-2",
       "file": "images/image-2.rle",
       "width": 100,
       "height": 100,
       "format": "rle1"
-    ]
+    }
   ]
 }
