@@ -1,8 +1,9 @@
 #ifndef NET_H
 #define NET_H
-#include <Arduino.h>
+#include "pch.h"
 
-bool fetchData();
-void connectWiFi();
+void checkForData();
+void checkForUpdate();
+void connectNetwork();
 
 #endif

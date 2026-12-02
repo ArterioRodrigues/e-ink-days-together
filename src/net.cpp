@@ -1,44 +1,82 @@
 #include "net.h"
 #include "config.h"
-#include <WiFi.h>
-#include <WiFiClientSecure.h>
-#include <HTTPClient.h>
-#include <ArduinoJson.h>
 
+String fetch(String url) {
+  WiFiClientSecure client;
+  client.setInsecure();
 
+  HTTPClient http;
+  http.begin(client, String(url));
 
-bool fetchData() {
-	WiFiClientSecure client;
-	client.setInsecure();
+  if (http.GET() != 200) {
+    Serial.printf("HTTP code: %d\n", http.GET());
+    http.end();
+    return "";
+  }
 
-	HTTPClient http;
-	http.begin(client, URL);
-
-	int code = http.GET();
-	Serial.printf("HTTP code: %d\n", code);
-	if (code != 200) {
-	http.end();
-	return false;
-	}
-
-	String payload = http.getString();
-	http.end();
-	Serial.println(payload);
-
-	JsonDocument doc;
-	DeserializationError err = deserializeJson(doc, payload);
-	if (err) {
-	Serial.print("JSON parse failed: ");
-	Serial.println(err.c_str());
-	return false;
-	}
-
-	serializeJsonPretty(doc, Serial);
-	Serial.println();
-	return true;
+  String payload = http.getString();
+  http.end();
+  return payload;
 }
 
-void connectWiFi() {
-	WiFi.begin(WIFI_SSID, WIFI_PASS);
-	while (WiFi.status() != WL_CONNECTED) delay(500);
+void checkForUpdate() {
+  String payload = fetch(FW_INFO_URL);
+
+  JsonDocument doc;
+  deserializeJson(doc, payload);
+
+  if ((int)doc["version"] > FW_VERSION) {
+    httpUpdate.setFollowRedirects(HTTPC_STRICK_FOLLOW_REDIRECTS);
+    httpUpdate.update(client, doc["url"].as<const char *>());
+  }
+}
+
+bool applyJson(const String &body) {
+  JsonDocument doc;
+
+  if (deserializeJson(doc, body)) {
+    Serial.println("bad JSON, keeping old data");
+    return false;
+  }
+
+  if (!doc["version"].is<int>() || !doc["items"].is<JsonArray>()) {
+    Serial.println("JSON, structure not as expected ");
+    return false;
+  }
+
+  int version = doc["version"];
+  if (version == DATA_VERSION) {
+    Serial.println("no change");
+    return false;
+  }
+
+  return true;
+}
+
+void checkForData() {
+  String payload = fetch(String(DATA_URL) + "?t=" + String(millis()));
+  if (!applyJson(payload)) {
+    http.end();
+    return;
+  }
+
+  File file = LittleFS.open("/data/data.json", "w");
+  file.print(payload);
+  file.close();
+
+  http.end();
+}
+
+void fetchImage(String path) {
+  String payload = fetch(String(IMAGES_URL) + String(path));
+  JsonDocument doc;
+  deserializeJson(doc, payload);
+
+  print(doc);
+}
+
+void connectNetwork() {
+  WiFi.begin(WIFI_SSID, WIFI_PASS);
+  while (WiFi.status() != WL_CONNECTED)
+    delay(500);
 }
