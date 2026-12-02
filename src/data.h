@@ -19,3 +19,4 @@ struct OnBoardData {
 };
 
 OnBoardData getData();
+void dumpData(const OnBoardData &data);

@@ -62,7 +62,7 @@ void checkForData() {
     return;
   }
 
-  File file = LittleFS.open("/data/data.json", "w");
+  File file = LittleFS.open("/data.json", "w");
   file.print(payload);
   file.close();
 }

@@ -1,10 +1,41 @@
 #include "data.h"
 #include "pch.h"
 
+void dumpData(const OnBoardData &data) {
+  Serial.println("=== OnBoardData ===");
+  Serial.printf("version:       %d\n", data.version);
+  Serial.printf("nextVisitDate: %s\n", data.nextVisitDate.c_str());
+  Serial.printf("firstDate:     %s\n", data.firstDate.c_str());
+
+  Serial.printf("notes (%u):\n", (unsigned)data.notes.size());
+  for (size_t i = 0; i < data.notes.size(); i++) {
+    Serial.printf("  [%u] %s\n", (unsigned)i, data.notes[i].c_str());
+  }
+
+  Serial.printf("movies (%u):\n", (unsigned)data.movies.size());
+  for (size_t i = 0; i < data.movies.size(); i++) {
+    Serial.printf("  [%u] ", (unsigned)i);
+    for (size_t j = 0; j < data.movies[i].size(); j++) {
+      if (j) Serial.print(" | ");
+      Serial.print(data.movies[i][j]);
+    }
+    Serial.println();
+  }
+
+  Serial.printf("images (%u):\n", (unsigned)data.images.size());
+  for (size_t i = 0; i < data.images.size(); i++) {
+    const OnBoardDataImage &img = data.images[i];
+    Serial.printf("  [%u] id=%s path=%s %dx%d format=%s\n",
+                  (unsigned)i, img.id.c_str(), img.path.c_str(),
+                  img.width, img.height, img.format.c_str());
+  }
+  Serial.println("===================");
+}
+
 OnBoardData getData() {
   OnBoardData data;
 
-  File file = LittleFS.open("/data/data.json", "r");
+  File file = LittleFS.open("/data.json", "r");
   if (!file) {
     Serial.println("data.json missing");
     return data;
