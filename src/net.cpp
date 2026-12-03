@@ -2,6 +2,7 @@
 #include "config.h"
 
 String fetch(String url) {
+
   WiFiClientSecure client;
   client.setInsecure();
 
@@ -9,7 +10,7 @@ String fetch(String url) {
   http.begin(client, String(url));
   int code = http.GET();
   if (code != 200) {
-    Serial.printf("HTTP code: %d\n", code);
+    Serial.printf("%s HTTP code: %d\n", url.c_str(), code);
     http.end();
     return "";
   }

@@ -16,7 +16,7 @@ constexpr const char *WIFI_PASS = "!kub3CTL4llDay!";
 
 // ---------- Backend ----------
 constexpr const char *DATA_URL = "https://raw.githubusercontent.com/ArterioRodrigues/e-ink-days-together/refs/heads/main/data/data.json";
-constexpr const char *IMAGES_URL = "https://raw.githubusercontent.com/ArterioRodrigues/e-ink-days-together/refs/heads/main/data";
+constexpr const char *IMAGES_URL = "https://raw.githubusercontent.com/ArterioRodrigues/e-ink-days-together/refs/heads/main/data/";
 constexpr const char *FW_INFO_URL = "https://raw.githubusercontent.com/ArterioRodrigues/e-ink-days-together/refs/heads/main/data/firmware.json";
 
 constexpr unsigned long DATA_VERSION = 0;
