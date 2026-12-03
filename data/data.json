@@ -14,7 +14,8 @@
     ["Your Name", "9", "8.5"],
     ["The Princess Bride", "8.5", "8"],
     ["Howl's Moving Castle", "9", "9"],
-    ["Paddington 2", "8", "8.5"]
+    ["Paddington 2", "8", "8.5"],
+	["Klaus", "8", "8.5"]
   ],
   "nextVisitDate": "Wed Dec  2 12:03:33 EST 2026",
   "firstDate": "Sat Dec  13 12:03:33 EST 2025",
@@ -22,14 +23,14 @@
   "images": [
 	{
       "id": "image-1",
-      "file": "images/image-1.rle",
+      "path": "images/image-1.rle",
       "width": 100,
       "height": 100,
       "format": "rle"
 	},
     {
       "id": "image-2",
-      "file": "images/image-2.rle",
+      "path": "images/image-2.rle",
       "width": 100,
       "height": 100,
       "format": "rle"

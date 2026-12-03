@@ -34,6 +34,6 @@ constexpr unsigned long POLL_MS = 60000;
 //   RES (RST)   -> EPD_RST
 //   BUSY        -> EPD_BUSY
 constexpr int EPD_CS = 5;
-constexpr int EPD_DC = 2;
-constexpr int EPD_RST = 4;
+constexpr int EPD_DC = 4;
+constexpr int EPD_RST = 2;
 constexpr int EPD_BUSY = 15;
