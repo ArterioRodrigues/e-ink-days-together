@@ -61,7 +61,7 @@ void checkForData() {
   if (!applyJson(payload)) {
     return;
   }
-
+  
   File file = LittleFS.open("/data.json", "w");
   file.print(payload);
   file.close();
@@ -76,4 +76,6 @@ void connectNetwork() {
   WiFi.begin(WIFI_SSID, WIFI_PASS);
   while (WiFi.status() != WL_CONNECTED)
     delay(500);
+
+  checkForData();
 }

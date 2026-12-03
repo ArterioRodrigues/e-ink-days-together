@@ -9,11 +9,9 @@ void setup() {
     Serial.begin(SERIAL_BAUD);
 
     LittleFS.begin(true);
-    
     connectNetwork();
-    checkForData();
-
     connectDisplay();
+
     lastPoll = millis();
 }
 

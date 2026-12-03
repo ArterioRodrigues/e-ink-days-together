@@ -4,6 +4,7 @@
 
 void checkForData();
 void checkForUpdate();
+void fetchImage(String path);
 void connectNetwork();
 
 #endif
