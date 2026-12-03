@@ -23,14 +23,14 @@
   "images": [
 	{
       "id": "frame_x",
-      "path": "/images/frame-x.bin.txt",
+      "path": "/images/frame-x.bin",
       "width": 100,
       "height": 100,
       "format": "rle"
 	},
     {
       "id": "square",
-      "path": "/images/square.rle",
+      "path": "/images/square.bin",
       "width": 100,
       "height": 100,
       "format": "rle"

@@ -70,6 +70,7 @@ void checkForData() {
 
 void fetchImage(String path) {
   String payload = fetch(String(IMAGES_URL) + String(path));
+  Serial.println(path);
   Serial.println(payload);
 }
 
