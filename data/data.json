@@ -22,22 +22,43 @@
 
   "images": [
 	{
-      "id": "frame_x",
+      "id": "/frame_x.bin",
       "path": "/images/frame-x.bin",
       "width": 100,
       "height": 100,
       "format": "rle"
 	},
     {
-      "id": "square",
+      "id": "/square.bin",
       "path": "/images/square.bin",
       "width": 100,
       "height": 100,
       "format": "rle"
     },
 	{
-      "id": "stripes",
+      "id": "/stripes.bin",
       "path": "/images/stripes.bin",
+      "width": 100,
+      "height": 100,
+      "format": "rle"
+    },
+	{
+      "id": "/dragon.bin",
+      "path": "/images/dragon.bin",
+      "width": 100,
+      "height": 100,
+      "format": "rle"
+    },
+	{
+      "id": "/explorer.bin",
+      "path": "/images/explorer.bin",
+      "width": 100,
+      "height": 100,
+      "format": "rle"
+    },
+	{
+      "id": "/knight.bin",
+      "path": "/images/knight.bin",
       "width": 100,
       "height": 100,
       "format": "rle"

@@ -14,7 +14,8 @@ String fetch(String url) {
     http.end();
     return "";
   }
-
+  
+  Serial.printf("Fetched Succesfully %s\n", url.c_str());
   String payload = http.getString();
   http.end();
   return payload;
@@ -68,10 +69,12 @@ void checkForData() {
   file.close();
 }
 
-void fetchImage(String path) {
+void fetchImage(String path, String filename) {
   String payload = fetch(String(IMAGES_URL) + String(path));
-  Serial.println(path);
-  Serial.println(payload);
+  
+  File file = LittleFS.open(filename, "w");
+  file.print(payload);
+  file.close();
 }
 
 void connectNetwork() {

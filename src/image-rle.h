@@ -6,4 +6,4 @@ struct RLE {
   uint8_t color;
 };
 
-void decompressRLE(const RLE *compressed, size_t compressedSize, uint8_t *output, size_t width, size_t height);
+bool decodeRLEFile(const char *path, uint8_t *out, int width, int height);

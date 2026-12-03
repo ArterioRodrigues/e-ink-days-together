@@ -1,24 +1,25 @@
 #include "image-rle.h"
 #include "config.h"
 
-void decompressRLE(const RLE *compressed, size_t compressedSize, uint8_t *output, size_t width, size_t height) {
-  size_t pixelIndex = 0;
-  size_t totalPixels = width * height;
+bool decodeRLEFile(const char *path, uint8_t *out, int width, int height) {
+  File f = LittleFS.open(path, "r");
+  if (!f) { Serial.printf("missing %s\n", path); return false; }
 
-  memset(output, 0, (totalPixels + 7) / 8);
+  int stride = (width + 7) / 8;
+  memset(out, 0, stride * height);
 
-  for (size_t i = 0; i < compressedSize; i++) {
-
-    for (uint16_t j = 0; j < compressed[i].count; j++) {
-
-      if (pixelIndex >= totalPixels)
-        return;
-
-      if (compressed[i].color == 1) {
-        output[pixelIndex / 8] |= (0x80 >> (pixelIndex % 8));
+  size_t total = (size_t)width * height, pos = 0;
+  uint8_t rec[3];
+  while (pos < total && f.read(rec, 3) == 3) {
+    uint16_t count = rec[0] | (rec[1] << 8);
+    uint8_t color = rec[2];
+    for (uint16_t i = 0; i < count && pos < total; i++, pos++) {
+      if (color) {
+        int x = pos % width, y = pos / width;
+        out[y * stride + x / 8] |= (0x80 >> (x % 8));
       }
-
-      pixelIndex++;
     }
   }
+  f.close();
+  return pos == total;
 }

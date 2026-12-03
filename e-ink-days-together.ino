@@ -17,8 +17,9 @@ void setup() {
 
 void loop() {
     if (millis() - lastPoll >= POLL_MS) {
-        lastPoll = millis();
         checkForData();
         checkForUpdate(); 
+
+        lastPoll = millis();
     }
 }
