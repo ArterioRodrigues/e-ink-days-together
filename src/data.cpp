@@ -4,8 +4,8 @@
 void dumpData(const OnBoardData &data) {
   Serial.println("=== OnBoardData ===");
   Serial.printf("version:       %d\n", data.version);
-  Serial.printf("nextVisitDate: %s\n", data.nextVisitDate.c_str());
-  Serial.printf("firstDate:     %s\n", data.firstDate.c_str());
+  Serial.printf("nextVisitDate: %dn", data.nextVisitDate);
+  Serial.printf("firstDate:     %d\n", data.firstDate);
 
   Serial.printf("notes (%u):\n", (unsigned)data.notes.size());
   for (size_t i = 0; i < data.notes.size(); i++) {

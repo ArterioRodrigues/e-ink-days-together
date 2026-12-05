@@ -152,8 +152,6 @@ void drawHome() {
   formatDate(firstSec, "since %b %d, %Y", buf, sizeof(buf));
   drawText(&FreeMono9pt7b, 104, 84, buf);
 
-  drawDashedLine(8, 100, 392, 100);
-
   // Next visit
   long nextSec = toSec(data.nextVisitDate); 
   drawText(&FreeMonoBold9pt7b, 8, 120, "NEXT VISIT");
@@ -169,7 +167,7 @@ void drawHome() {
   drawTextRight(&FreeMonoBold18pt7b, 392, 140, countdown);
 
   // Note of the day
-  drawDashedRect(8, 156, 384, 92);
+  drawDashedRect(8, 156, 384, 100);
   drawText(&FreeMonoBold9pt7b, 18, 176, "NOTE OF THE DAY");
   drawWrapped(&FreeMono12pt7b, 18, 196, 364, 20, noteOfDay, 3);
 
