@@ -4,63 +4,270 @@
     "Thinking about you today.",
     "Can't wait to see you soon.",
     "You make every day better.",
-    "Fifteen days closer to you.",
+    "Frist kiss November 21th 2026.",
     "You're my favorite person.",
-    "Miss your face. Love you."
+    "Miss your face. Love you.",
+    "Love yourself take health seriously",
+    "November 22nd 2025 never forget",
+    "I wrote, 'Nov 16th - I told Latch I like her and she's literal perfect...I was scared to say I love her so I said I liked her.",
+    "I love how mature you are",
+    "She believe in me and thinks I am better than I am",
+    "Learning your new sides are awesome",
+    "Enjoy life I get to do this. Enjoy the time with the one's you love.",
+    "Don't worry about the future it's not promise",
+    "November 11th 2025, you made me a miss you card, which I treat as a teasure",
+    "Don't forget the importance of forming a connection",
+    "Relationships are built on, communication, emotional intimacy, trust and connection",
+    "Fav flowers: Tolups, hydrangers, Hibiscus and Datilia",
+    "Fav snacks: Starwberry icecream + yellow cake + whip cream Rolled Stone",
+    "December 13th 2025, you asked me out :)",
+    "Love how you put time and effort into me",
+    "Love how you beileve in me",
+    "You are very supportive",
+    "Love your smile and how excited you get when we go out(Disney Girly)",
+    "You put effort in stuff I like",
+    "You don't care when I am sweaty",
+    "Always includes and wants me around",
+    "Jan 5th 2026, I love Lacth",
+    "March 9th 2026, Latch care so much about me I love that she care so much about my ears. Make me feel less anxious",
+    "March 30th 2026, Latch came with to Kelvin she made me feel better she is my hype man she believes alot in me",
+    "If it was meant to happen it will happen",
+    "Don't waste your blessings",
+    "I love that you pick up for people and is not scared to defend them",
+    "Strong sense of right and wrong",
+    "June 12th 2026, I told my mom I love Latch",
+    "Don't make the same mistake twice",
+    "Quote I like -'If you can't change your mind change your prespective'",
+    "How you choose to react to something will define your future",
+    "Choice is one of the greatest gifts not used",
+    "July 3rd 2026, My baby is one of a kind",
+    "July 3rd 2026, She is so kind and loving she stayed up with me to let me sleep",
+    "Home is wherever you are.",
+    "You make me want to be a better person.",
+    "I love our movie nights.",
+    "You are so much stronger than you think.",
+    "I'm so proud of you.",
+    "Your laugh is my favorite sound.",
+    "You make ordinary days feel special.",
+    "I'm so lucky I get to love you.",
+    "You are beautiful inside and out.",
+    "Every moment with you is my favorite.",
+    "Thank you for being you.",
+    "I choose you, every day.",
+    "You make me feel like I can do anything.",
+    "Missing you is just proof of how much I love you.",
+    "You deserve all the good things coming your way.",
+    "Being with you feels easy and right.",
+    "I love how you care about the little things.",
+    "No matter what, I'm on your team.",
+    "Rest well, you did great today.",
+    "You are my favorite part of every day."
   ],
   "movies": [
-    ["Spirited Away", "9", "9.5"],
-    ["La La Land", "8", "9"],
-    ["Your Name", "9", "8.5"],
-    ["The Princess Bride", "8.5", "8"],
-    ["Howl's Moving Castle", "9", "9"],
-    ["Paddington 2", "8", "8.5"],
-	["Klaus", "8", "8.5"]
+    ["Stranger Things", "7.5", "8"],
+    ["Bridgerton Season 4 Part 1", "8.5", "9"],
+    ["Cinderella", "10", "7"],
+    ["Spider-Man 1", "6.5", "8"],
+    ["Spider-Man Homecoming", "8", "9"],
+    ["The Princess and the Frog", "10", "7"],
+    ["Captain America", "8.5", "8.5"],
+    ["Project Hail Mary", "9.5", "8"],
+    ["Super Mario", "8", "7"],
+    ["A Knight of the Seven Kingdoms", "9", "9"],
+    ["Bridgerton Season 4 Part 2", "9.5", "9"],
+    ["Remarkable Bright Creatures", "6", "7"],
+    ["White Chicks", "10", "8"],
+    ["Spider-Man Far From Home", "9", "8.5"],
+    ["Hoppers", "10", "10"],
+    ["The New Avengers", "8.5", "8.5"],
+    ["Vampire Diaries S1", "8.5", "8"],
+    ["X-Men", "6.5", "8"],
+    ["X2", "7.5", "8"],
+    ["X-Men The Last Stand", "7", "7"],
+    ["Hercules", "9", "9"],
+    ["Madea's Destination Wedding", "8", "8"],
+    ["Treasure Planet", "7", "9"],
+    ["National Lampoon's Christmas Vacation", "4.5", "4"],
+    ["The Christmas Chronicles", "9", "7"],
+    ["Klaus", "10", "10"],
+    ["A Knight Before Christmas", "8.5", "8.5"]
   ],
-  "nextVisitDate": "Wed Dec  2 12:03:33 EST 2026",
-  "firstDate": "Sat Dec  13 12:03:33 EST 2025",
-
+  "nextVisitDate": "1796231013",
+  "firstDate": "1765645413",
   "images": [
-	{
-      "id": "/frame_x.bin",
-      "path": "/images/frame-x.bin",
-      "width": 100,
-      "height": 100,
-      "format": "rle"
-	},
     {
-      "id": "/square.bin",
-      "path": "/images/square.bin",
-      "width": 100,
-      "height": 100,
+      "id": "/heart.bin",
+      "path": "/images/heart.bin",
+      "width": 75,
+      "height": 75,
       "format": "rle"
     },
-	{
-      "id": "/stripes.bin",
-      "path": "/images/stripes.bin",
-      "width": 100,
-      "height": 100,
+    {
+      "id": "/star.bin",
+      "path": "/images/star.bin",
+      "width": 75,
+      "height": 75,
       "format": "rle"
     },
-	{
-      "id": "/dragon.bin",
-      "path": "/images/dragon.bin",
-      "width": 100,
-      "height": 100,
+    {
+      "id": "/smiley.bin",
+      "path": "/images/smiley.bin",
+      "width": 75,
+      "height": 75,
       "format": "rle"
     },
-	{
-      "id": "/explorer.bin",
-      "path": "/images/explorer.bin",
-      "width": 100,
-      "height": 100,
+    {
+      "id": "/cat.bin",
+      "path": "/images/cat.bin",
+      "width": 75,
+      "height": 75,
       "format": "rle"
     },
-	{
-      "id": "/knight.bin",
-      "path": "/images/knight.bin",
-      "width": 100,
-      "height": 100,
+    {
+      "id": "/flower.bin",
+      "path": "/images/flower.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/doubleheart.bin",
+      "path": "/images/doubleheart.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/moon.bin",
+      "path": "/images/moon.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/coffee.bin",
+      "path": "/images/coffee.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/paw.bin",
+      "path": "/images/paw.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/bunny.bin",
+      "path": "/images/bunny.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/ghost.bin",
+      "path": "/images/ghost.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/shark.bin",
+      "path": "/images/shark.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/elephant.bin",
+      "path": "/images/elephant.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/deer.bin",
+      "path": "/images/deer.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/dog.bin",
+      "path": "/images/dog.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/turtle.bin",
+      "path": "/images/turtle.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/octopus.bin",
+      "path": "/images/octopus.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/jellyfish.bin",
+      "path": "/images/jellyfish.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/whale.bin",
+      "path": "/images/whale.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/fox.bin",
+      "path": "/images/fox.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/penguin.bin",
+      "path": "/images/penguin.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/owl.bin",
+      "path": "/images/owl.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/frog.bin",
+      "path": "/images/frog.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/panda.bin",
+      "path": "/images/panda.bin",
+      "width": 75,
+      "height": 75,
+      "format": "rle"
+    },
+    {
+      "id": "/crab.bin",
+      "path": "/images/crab.bin",
+      "width": 75,
+      "height": 75,
       "format": "rle"
     }
   ]

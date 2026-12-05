@@ -1,6 +1,7 @@
 #include "net.h"
 #include "config.h"
 
+static int currentDataVersion = DATA_VERSION;
 String fetch(String url) {
 
   WiFiClientSecure client;
@@ -35,11 +36,12 @@ bool applyJson(const String &body) {
   }
 
   int version = doc["version"];
-  if (version == DATA_VERSION) {
-    Serial.println("no change");
+  if (version == currentDataVersion) {
+    Serial.println("No change to data.json");
     return false;
   }
-
+  
+  currentDataVersion = version;
   return true;
 }
 
@@ -56,6 +58,8 @@ void checkForUpdate() {
     httpUpdate.setFollowRedirects(HTTPC_STRICT_FOLLOW_REDIRECTS);
     httpUpdate.update(client, doc["url"].as<const char *>());
   }
+  
+  Serial.println("No change to FW");
 }
 
 void checkForData() {

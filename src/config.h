@@ -20,7 +20,7 @@ constexpr const char *IMAGES_URL = "https://raw.githubusercontent.com/ArterioRod
 constexpr const char *FW_INFO_URL = "https://raw.githubusercontent.com/ArterioRodrigues/e-ink-days-together/refs/heads/main/data/firmware.json";
 
 constexpr unsigned long DATA_VERSION = 0;
-constexpr unsigned long FW_VERSION = 0;
+constexpr unsigned long FW_VERSION = 1;
 constexpr unsigned long POLL_MS = 60000;
 
 // ---------- E-ink display pinout  ----------

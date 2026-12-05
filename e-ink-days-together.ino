@@ -2,13 +2,14 @@
 #include "src/pch.h"
 #include "src/net.h"
 #include "src/display.h"
+#include "src/littleFS.h"
 
 unsigned long lastPoll = 0;
 
 void setup() {
     Serial.begin(SERIAL_BAUD);
 
-    LittleFS.begin(true);
+    connectLittleFS();
     connectNetwork();
     connectDisplay();
 
@@ -16,10 +17,9 @@ void setup() {
 }
 
 void loop() {
-    if (millis() - lastPoll >= POLL_MS) {
-        checkForData();
-        checkForUpdate(); 
-
-        lastPoll = millis();
-    }
+    // if (millis() - lastPoll >= POLL_MS) {
+    //     checkForData();
+    //     checkForUpdate(); 
+    //     lastPoll = millis();
+    // }
 }
