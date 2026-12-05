@@ -27,3 +27,8 @@
 #include <HTTPUpdate.h>
 #include <LittleFS.h>
 #include <Vector>
+
+#include <math.h>
+#include <stdio.h>
+#include <string.h>
+#include <time.h>

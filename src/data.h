@@ -13,8 +13,8 @@ struct OnBoardData {
   int version;
   std::vector<String> notes;
   std::vector<std::vector<String>> movies;
-  String nextVisitDate;
-  String firstDate;
+  int nextVisitDate;
+  int firstDate;
   std::vector<OnBoardDataImage> images;
 };
 

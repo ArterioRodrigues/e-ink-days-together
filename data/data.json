@@ -92,8 +92,8 @@
     ["Klaus", "10", "10"],
     ["A Knight Before Christmas", "8.5", "8.5"]
   ],
-  "nextVisitDate": "1796231013",
-  "firstDate": "1765645413",
+  "nextVisitDate": 1796231013,
+  "firstDate": 1765645413,
   "images": [
     {
       "id": "/heart.bin",

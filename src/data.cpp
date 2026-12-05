@@ -50,8 +50,8 @@ OnBoardData getData() {
   }
 
   data.version       = doc["version"].as<int>();
-  data.nextVisitDate = doc["nextVisitDate"].as<String>();
-  data.firstDate     = doc["firstDate"].as<String>();
+  data.nextVisitDate = doc["nextVisitDate"].as<int>();
+  data.firstDate     = doc["firstDate"].as<int>();
 
   for (JsonVariant v : doc["notes"].as<JsonArray>()) {
     data.notes.push_back(v.as<String>());

@@ -17,9 +17,10 @@ void setup() {
 }
 
 void loop() {
-    // if (millis() - lastPoll >= POLL_MS) {
-    //     checkForData();
-    //     checkForUpdate(); 
-    //     lastPoll = millis();
-    // }
+    if (millis() - lastPoll >= POLL_MS) {
+        checkForData();
+        checkForUpdate();
+        connectDisplay();
+        lastPoll = millis();
+    }
 }

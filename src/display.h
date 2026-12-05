@@ -1,5 +1,5 @@
 #pragma once
 #include "pch.h"
 
-void connectDisplay();
+void connectDisplay(bool showMovies = false);
 void drawDisplay();
